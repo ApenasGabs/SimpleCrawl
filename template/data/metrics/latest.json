@@ -1,11 +1,11 @@
 {
-  "timestamp": "2026-12-29T01:18:09.437Z",
+  "timestamp": "2026-12-29T14:01:54.269Z",
   "gitRef": "main",
   "primaryMode": "manual",
   "fallbackTriggered": false,
   "shadowEnabled": false,
   "shadowMode": "none",
-  "runDurationMs": 1000,
+  "runDurationMs": 2000,
   "shadowDurationMs": 0,
   "files": 3,
   "mergedItems": 12,
